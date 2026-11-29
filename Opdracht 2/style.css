@@ -1,0 +1,62 @@
+/* =========================================================
+   Opdracht 2 - Bootstrap rows & columns
+   Eigen style.css (staat NÁ de Bootstrap stylesheet)
+   ========================================================= */
+
+/* --- classes uit de opdracht --- */
+
+.achtergrond-licht {
+    background-color: #eee;
+    padding: 20px;
+}
+
+.achtergrond-donker {
+    background-color: #aaa;
+    padding: 20px;
+}
+
+.achtergrond-wit {
+    background-color: #fff;
+    padding: 15px;
+}
+
+
+/* --- extra styling voor deze opdracht --- */
+
+/* afgeronde hoekjes voor alle witte blokken */
+.achtergrond-wit {
+    border-radius: 6px;
+}
+
+/* zwarte balk onderaan de pagina */
+.achtergrond-zwart {
+    background-color: #111;
+    color: #fff;
+    padding: 15px 20px;
+}
+
+/* de hele pagina in monospace, zoals in het voorbeeld */
+body {
+    font-family: "Courier New", Courier, monospace;
+    color: #111;
+}
+
+/* koppen */
+h2 {
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+/* tabel */
+.table th {
+    font-weight: 700;
+}
+
+.table a {
+    color: #6f42c1;
+}
