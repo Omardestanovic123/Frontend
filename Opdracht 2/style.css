@@ -28,6 +28,13 @@
     border-radius: 6px;
 }
 
+/* grijze banden over de volle breedte zoals in het voorbeeld.
+   De class "container" blijft in de HTML staan (zoals gevraagd in de opdracht),
+   maar we halen de max-width weg zodat de secties van rand tot rand lopen. */
+section.container {
+    max-width: none;
+}
+
 /* zwarte balk onderaan de pagina */
 .achtergrond-zwart {
     background-color: #111;
