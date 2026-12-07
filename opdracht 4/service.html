@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Opdracht 4 - Service</title>
+
+    <!-- Bootstrap stylesheet -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+          crossorigin="anonymous">
+
+    <!-- Eigen style.css NÁ Bootstrap -->
+    <link href="style.css" rel="stylesheet">
+  </head>
+
+  <body>
+
+    <!-- =========================================================
+         NAVBAR - zelfde opzet als de homepagina
+         ========================================================= -->
+    <nav class="site-nav position-fixed flex justify-content-between align-items-center">
+
+      <ul class="site-nav-links flex justify-content-start align-items-center">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="service.html" class="actief">Service</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="site-nav-auth flex justify-content-end align-items-center">
+        <a href="#">Login</a>
+        <span class="site-nav-divider">|</span>
+        <a href="#" class="register">Register</a>
+      </div>
+
+    </nav>
+
+    <div class="site-nav-spacer"></div>
+
+
+    <!-- =========================================================
+         BANNER - zelfde structuur, ANDERE flex-classes:
+         justify-content-end + align-items-start = RECHTSBOVEN
+         ========================================================= -->
+    <header class="banner position-relative">
+
+      <img src="images/rocket-league.webp"
+           class="banner-img position-absolute"
+           alt="Rocket League banner">
+
+      <div class="banner-overlay position-absolute"></div>
+
+      <div class="banner-content flex justify-content-end align-items-start">
+        <div class="banner-tekst text-end">
+          <h1>Service</h1>
+          <p>Wat kan ik voor je doen?</p>
+        </div>
+      </div>
+
+    </header>
+
+
+    <!-- =========================================================
+         INHOOD - 3 serviceblokken (net als opdracht 2)
+         ========================================================= -->
+    <main class="sectie sectie-licht">
+      <div class="container">
+        <h2>Service</h2>
+        <p class="mb-4">
+          Een overzicht van de services. De kaarten staan met flex
+          utility-classes naast elkaar en klappen op kleine schermen
+          automatisch onder elkaar.
+        </p>
+
+        <div class="kaartjes flex flex-wrap justify-content-between align-items-stretch">
+          <div class="kaart">
+            <h3>Webdesign</h3>
+            <p class="mb-0">
+              Een moderne layout met een duidelijke navbar, een grote banner
+              en een consistente stijl over alle pagina's.
+            </p>
+          </div>
+
+          <div class="kaart">
+            <h3>Responsive</h3>
+            <p class="mb-0">
+              Flexbox en utility classes zorgen ervoor dat de pagina op
+              telefoon, tablet en desktop goed blijft werken.
+            </p>
+          </div>
+
+          <div class="kaart">
+            <h3>Onderhoud</h3>
+            <p class="mb-0">
+              Kleine herbruikbare utility classes maken de CSS makkelijk aan
+              te passen en uit te breiden.
+            </p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container flex flex-wrap justify-content-between align-items-center">
+        <span>Opdracht 4 - Navbar en Banner</span>
+        <span>Frontend development</span>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+            crossorigin="anonymous"></script>
+  </body>
+</html>
