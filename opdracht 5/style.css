@@ -1,0 +1,41 @@
+/* ============================================================
+   Opdracht 5 - Bubbles
+   Eigen classes: 1 class = 1 gedrag, de naam zegt wat het doet
+   en je kunt ze hergebruiken op meerdere elementen.
+   ============================================================ */
+
+/* Ruimte tussen de bubbel en de rand van de browser */
+.spaced {
+  margin: 1.5rem;
+}
+
+/* Scrollt mee, maar plakt bovenaan zodra hij de top raakt */
+.sticky-top-of-page {
+  position: sticky;
+  top: 0;
+}
+
+/* Maakt een element het referentiepunt:
+   absolute kinderen hangen aan DIT element */
+.relative-anchor {
+  position: relative;
+}
+
+/* Het pilletje rechtsboven IN de bubbel (niet erbuiten) */
+.counter-top-right {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+}
+
+/* Een klein beetje naar rechts geschoven */
+.shifted-right {
+  margin-left: 10%;
+}
+
+/* Hangt rechtsonderin de bubble-container */
+.bottom-right {
+  position: absolute;
+  bottom: 1.5rem;
+  right: 1.5rem;
+}

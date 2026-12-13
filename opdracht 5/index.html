@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Required meta tags -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+  <!-- Eigen style.css NÁ de Bootstrap stylesheet -->
+  <link href="style.css" rel="stylesheet">
+
+  <title>Opdracht 5 - Bubbles</title>
+  <style>
+    /* Achtergrond van de docent: cirkels, 300vh hoog (3 keer scrollen) */
+    .bg-cirkles {
+      height: 300vh;
+      background: radial-gradient(circle at center,
+          rgb(255 255 255 / 0.03) 0vw,
+          rgb(255 255 255 / 0.03) 25vw,
+          transparent 0%),
+        radial-gradient(circle at center,
+          rgb(255 255 255 / 0.06) 25vw,
+          rgb(255 255 255 / 0.063) 50vw,
+          transparent 0%),
+        radial-gradient(circle at center,
+          rgb(255 255 255 / 0.06) 50vw,
+          rgb(255 255 255 / 0.09) 75vw,
+          transparent 0%), hsl(246, 96%, 10%);
+    }
+  </style>
+</head>
+
+<body class="bg-cirkles">
+
+  <!-- De bubble-container. relative-anchor maakt DIT het referentiepunt,
+       zodat bubbel 5 (absolute) zich aan de container vastpint -->
+  <div class="container border border-danger mt-4 p-4 relative-anchor">
+
+    <!-- BUBBEL 1 - blijft in de normale volgorde (scrollt dus gewoon mee)
+         en heeft ruimte tot de rand van de browser -->
+    <div class="card w-25 p-4 spaced">
+      <h2>I scroll with the page</h2>
+    </div>
+
+    <!-- BUBBEL 2 - scrollt mee, maar plakt bovenaan zodra hij
+         de top van het venster raakt (position: sticky) -->
+    <div class="card w-25 p-4 sticky-top-of-page">
+      <h2>I scroll with the page until I reach the top</h2>
+    </div>
+
+    <!-- BUBBEL 3 - de bubbel wordt het referentiepunt, zodat het
+         pilletje absolute rechtsboven IN de bubbel hangt -->
+    <div class="card w-25 p-4 relative-anchor">
+      <span class="counter-top-right badge rounded-pill bg-danger">3</span>
+      <h2>I'm have a pill at the top right</h2>
+    </div>
+
+    <!-- BUBBEL 4 - een klein beetje naar rechts geschoven -->
+    <div class="card w-25 p-4 shifted-right">
+      <h2>I'm a in the middle and little right</h2>
+    </div>
+
+    <!-- BUBBEL 5 - hangt uit de normale volgorde en pint zich
+         rechtsonderin de bubble-container vast -->
+    <div class="card w-25 p-4 bottom-right">
+      <h2>I'm at the bottom right</h2>
+    </div>
+
+  </div>
+
+</body>
+
+</html>
