@@ -9,6 +9,12 @@
   margin: 1.5rem;
 }
 
+/* Zet elementen naast elkaar op 1 rij (bubbel 1 en 2, zoals de GIF) */
+.side-by-side {
+  display: inline-block;
+  vertical-align: top;
+}
+
 /* Scrollt mee, maar plakt bovenaan zodra hij de top raakt */
 .sticky-top-of-page {
   position: sticky;

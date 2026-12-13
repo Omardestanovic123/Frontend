@@ -37,17 +37,17 @@
 
   <!-- De bubble-container. relative-anchor maakt DIT het referentiepunt,
        zodat bubbel 5 (absolute) zich aan de container vastpint -->
-  <div class="container border border-danger mt-4 p-4 relative-anchor">
+  <div class="container mt-4 p-4 relative-anchor">
 
     <!-- BUBBEL 1 - blijft in de normale volgorde (scrollt dus gewoon mee)
          en heeft ruimte tot de rand van de browser -->
-    <div class="card w-25 p-4 spaced">
+    <div class="card w-25 p-4 spaced side-by-side">
       <h2>I scroll with the page</h2>
     </div>
 
     <!-- BUBBEL 2 - scrollt mee, maar plakt bovenaan zodra hij
          de top van het venster raakt (position: sticky) -->
-    <div class="card w-25 p-4 sticky-top-of-page">
+    <div class="card w-25 p-4 sticky-top-of-page side-by-side spaced">
       <h2>I scroll with the page until I reach the top</h2>
     </div>
 
