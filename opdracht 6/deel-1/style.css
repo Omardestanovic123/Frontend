@@ -1,0 +1,128 @@
+/* ============================================================
+   Opdracht 6 Deel 1 - Wireframes naar CSS Grid (geen Bootstrap)
+   Opzet van de docent, ingevuld met de juiste waarden.
+   ============================================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+/* --- BODY = het grote grid van de hele pagina ----------------
+   Standaard (mobiel): alles onder elkaar in 1 kolom.
+   Elke blok-vorm krijgt een naam via grid-template-areas. */
+body {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "header"
+    "nav"
+    "hero"
+    "aside"
+    "main"
+    "footer";
+  gap: 16px;
+  margin: 0;
+  padding: 16px;
+  min-height: 100vh; /* verplicht: zo krijgen de blokjes hoogte */
+  background: #edf1f5;
+  color: #17212b;
+  font-family: system-ui, sans-serif;
+}
+
+/* Elk element gaat naar zijn eigen plek in het grid */
+header  { grid-area: header; }
+nav     { grid-area: nav; }
+section { grid-area: hero; }   /* de promobalk */
+aside   { grid-area: aside; }  /* categorieën */
+footer  { grid-area: footer; }
+
+/* --- MAIN = het tweede grid voor de productkaarten ----------- */
+main {
+  grid-area: main;
+  display: grid;
+  grid-template-columns: repeat(1, 1fr); /* mobiel: 1 productkolom */
+  gap: 16px;
+}
+
+/* --- Tijdelijke kleurtjes zodat je de blokjes ziet ---------- */
+header {
+  background: #17212b;
+  color: white;
+  padding: 16px;
+}
+
+nav {
+  background: #dbe7f0;
+  padding: 12px 16px;
+  display: flex;
+  gap: 16px;
+}
+
+section {
+  background: #fbe3e3;
+  padding: 16px;
+}
+
+aside {
+  background: #dbe7f0;
+  padding: 16px;
+}
+
+main {
+  background: #ffffff;
+  padding: 16px;
+}
+
+main h2 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+}
+
+article.product {
+  background: #dbe7f0;
+  padding: 40px 16px;
+  text-align: center;
+}
+
+footer {
+  background: #17212b;
+  color: white;
+  padding: 12px 16px;
+  text-align: center;
+}
+
+/* --- Media queries: de drie breakpoints ---------------------- */
+
+/* Tablet: 601-900px -> twee productkolommen.
+   body blijft zoals hij is: alles onder elkaar. */
+@media (max-width: 900px) {
+  main {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobiel: t/m 600px. Deze regels staan na de tabletregels
+   en winnen dus op mobiel -> weer 1 kolom. */
+@media (max-width: 600px) {
+  main {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+/* Desktop: vanaf 901px -> categorieënpaneel NAAST de producten
+   (2 kolommen: aside + main) en drie productkolommen. */
+@media (min-width: 901px) {
+  body {
+    grid-template-columns: 240px 1fr;
+    grid-template-areas:
+      "header header"
+      "nav    nav"
+      "hero   hero"
+      "aside  main"
+      "footer footer";
+  }
+
+  main {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
